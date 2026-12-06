@@ -1,0 +1,92 @@
+{
+  "hardware": {
+    "torch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce GTX 1650"
+  },
+  "backends": [
+    {
+      "backend": "Brian2 (CPU, repo baseline)",
+      "mean_step_ms": 0.2891,
+      "p50_step_ms": 0.2891,
+      "p95_step_ms": 0.2891,
+      "p99_step_ms": 0.2891,
+      "realtime_factor": 0.3459010722933241,
+      "peak_ram_mb": 0.0,
+      "peak_vram_mb": null,
+      "total_spikes": 0,
+      "steps": 10000,
+      "dt_ms": 0.1,
+      "note": "From data/results/nature_2026_07/no_io/timing_summary.csv (t=1s, n=1)"
+    },
+    {
+      "backend": "SciPy Sparse (CPU)",
+      "mean_step_ms": 2.726657400315162,
+      "p50_step_ms": 2.628050002385862,
+      "p95_step_ms": 3.7038399954326446,
+      "p99_step_ms": 4.246006995381322,
+      "realtime_factor": 0.036674941262676224,
+      "peak_ram_mb": 1125.13671875,
+      "peak_vram_mb": null,
+      "total_spikes": 940,
+      "steps": 500,
+      "dt_ms": 0.1,
+      "note": ""
+    },
+    {
+      "backend": "PyTorch Sparse (CPU)",
+      "mean_step_ms": 21.754910399904475,
+      "p50_step_ms": 20.600599978934042,
+      "p95_step_ms": 29.47694498870987,
+      "p99_step_ms": 35.20506999833742,
+      "realtime_factor": 0.004596663381359599,
+      "peak_ram_mb": 1125.13671875,
+      "peak_vram_mb": null,
+      "total_spikes": 920,
+      "steps": 500,
+      "dt_ms": 0.1,
+      "note": ""
+    },
+    {
+      "backend": "PyTorch Sparse (CUDA)",
+      "mean_step_ms": 3.408111199445557,
+      "p50_step_ms": 3.008550003869459,
+      "p95_step_ms": 4.828845009615179,
+      "p99_step_ms": 5.390049000270664,
+      "realtime_factor": 0.02934176561382984,
+      "peak_ram_mb": 1306.75,
+      "peak_vram_mb": 195.82568359375,
+      "total_spikes": 1050,
+      "steps": 500,
+      "dt_ms": 0.1,
+      "note": ""
+    }
+  ],
+  "ipc": {
+    "shared_memory_copy_mean_ms": 0.01303660066332668,
+    "shared_memory_copy_p99_ms": 0.017412015877198418,
+    "pickle_ipc_mean_ms": 0.08389360056025907,
+    "pickle_ipc_p99_ms": 0.21683002007193852,
+    "ipc_speedup": 6.435235896751869
+  },
+  "rendering": [
+    {
+      "mode": "Single-Process Blocking OpenGL",
+      "frames": 120,
+      "mean_frame_ms": 42.776657500993075,
+      "p99_frame_ms": 57.15967302181526,
+      "jitter_std_ms": 10.890946003737776,
+      "effective_fps": 23.377235586412628,
+      "sim_budget_used_pct": 40.214428471973726
+    },
+    {
+      "mode": "Zero-Copy SharedMemory (VisPy MP)",
+      "frames": 120,
+      "mean_frame_ms": 18.08215500350343,
+      "p99_frame_ms": 21.334306007483974,
+      "jitter_std_ms": 1.7432516494822285,
+      "effective_fps": 55.30314278393528,
+      "sim_budget_used_pct": 97.37050606288224
+    }
+  ]
+}
